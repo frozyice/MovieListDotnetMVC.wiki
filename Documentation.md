@@ -1,1 +1,16 @@
-gfdfg
+# Project goal
+Create a Single Page Application (SPA) that allows you to search for movies by title and category and view movie details.
+
+# My previous experience
+* Building MVC webapp with .NET, Spring Boot and Node.js.
+* CSS frameworks like Bootstrap, Bulma, Materialize.
+* Vanilla JS.
+* No experience with JS frameworks like Angular, Vue.js or React.
+
+# Progress
+## 20/04/2020
+* Read about requirements and researched (1.5h)
+* Built backend controller > service > repository logic (4h)
+## 21/04/2020
+* **Problem:** I had no idea how keep dummy data static. Once I created repo or service object in controller, repo object was created each time controller was triggered.
+* **Solution:** 
