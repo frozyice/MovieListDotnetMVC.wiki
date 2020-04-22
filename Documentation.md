@@ -19,7 +19,7 @@ Create a Single Page Application (SPA) that allows you to search for movies by t
 * **Solution:** Instead creating new Category entitis with Movies entities, I created Category entities first and then Movie entities.
 * Update view (2min)
 
-# How to solve
+# How to solve (if had more time)
 * Single Page Application
 * Search w autocomplete
 
