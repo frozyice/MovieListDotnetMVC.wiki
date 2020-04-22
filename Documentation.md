@@ -17,3 +17,5 @@ Create a Single Page Application (SPA) that allows you to search for movies by t
 *
 
 # Used Sources
+
+# Technology used
