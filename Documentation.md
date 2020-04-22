@@ -12,7 +12,7 @@ Create a Single Page Application (SPA) that allows you to search for movies by t
 * Read about requirements and researched (1.5h)
 * Built backend controller > service > repository logic (4h)
 ## 21/04/2020
-* **Problem:** I had no idea how keep dummy data static. Once I created repo or service object in controller, repo object was created each time controller was triggered.
-* **Solution:** 
+* **Problem:** I had no idea how keep dummy data static. Once I created repo or service object in controller, object was created each time controller was triggered, recreating IDs for Movie model.
+* **Solution:** Built code first database, with Seed method.
 
 # Used Sources
