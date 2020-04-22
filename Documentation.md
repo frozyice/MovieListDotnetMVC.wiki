@@ -14,7 +14,10 @@ Create a Single Page Application (SPA) that allows you to search for movies by t
 * **Problem:** I had no idea how keep dummy data static. Once I created repo or service object in controller, object was created each time controller was triggered, recreating IDs for Movie model.
 * **Solution:** Built code first database, with Seed method for dummy data.
 ## 22/04/2020
-*
+* Updated DbInitializer (30min)
+* **Problem:** Category Name did not show up page.
+* **Solution:** Instead creating new Category entitis with Movies entities, I created Category entities first and then Movie entities.
+* Update view (2min)
 
 # Used Sources
 
