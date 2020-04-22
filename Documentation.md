@@ -20,6 +20,8 @@ Create a Single Page Application (SPA) that allows you to search for movies by t
 * Update view (2min)
 
 # How to solve
+* Single Page Application
+* Search w autocomplete
 
 # Used Sources
 
